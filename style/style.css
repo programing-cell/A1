@@ -128,3 +128,46 @@
     font-weight:400px;
     text-align: center;
 }
+#logo{
+    width:1300px;
+    margin:120px 120px;
+    display:flex;
+    justify-content: flex-start;
+    align-items:center;
+    gap:60px;
+}
+#logo .image{
+    border-radius: 12px;
+}
+.sol-box h4{
+    font-size:16px;
+    font-weight: 5000px;
+    text-align: left;
+    text-transform: uppercase;
+    color: var(--#30B868,rgba(70,145,101,1));
+    margin-bottom: 16px;
+
+}
+.sol-box h2{
+    font-style: Bold;
+    font-size:48px;
+    font-weight: 700px;
+    line-height: 58px;
+    text-align: left;
+    text-transform:capitalize;
+    color: var(--#001931);
+    margin-bottom: 16px;
+
+}
+.sol-box p{
+    font-size: 16px;
+    font-weight: 400px;
+    line-height: 20px;
+    text-align:left;
+    margin-bottom: 40px;
+}
+.sol-box .capture img,h4{
+    display:inline;
+    gap:6px;
+
+}
