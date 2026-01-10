@@ -39,7 +39,8 @@
 }
 #banner{
     width:1500px;
-    height:1300px;
+    /* height:1300px; */
+    height: 700px;
     padding-top:53px;
     
     background: url(../assets/hero-bg.png);
@@ -88,4 +89,42 @@
     padding:12px 16px;
     border-radius: 5px;
 
+}
+#notes{
+    margin:0px 120px 120px 120px;
+    width: 1300px;
+}
+.structure h2{
+    font-size: 48px;
+    font-weight: 700px;
+    font-style: bold;
+    text-align: center;
+    margin-top: 132px;
+    margin-bottom: 16px;
+    
+}
+.structure p{
+    font-size: 16px;
+    font-weight:400px;
+    line-height: 20px;
+    text-align: center;
+
+}
+.image-container{
+    display:flex;
+    width:1200px;
+    gap: 44px;
+    justify-content: flex-start;
+    padding: 0px 120px;
+}
+.image-container .image h4{
+    font-size:24px;
+    font-weight: 600px;
+    text-align: center;
+
+}
+.image-container .image p{
+    font-size:16px;
+    font-weight:400px;
+    text-align: center;
 }
