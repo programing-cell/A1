@@ -171,3 +171,41 @@
     gap:6px;
 
 }
+footer{
+    margin:120px;
+}
+#footer{
+    display:flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items:center;
+    gap:40PX;
+    padding:120px;
+    background: rgba(255, 255, 255, 1);
+}
+.ready h1{
+    font-size:40px;
+    font-weight:700;
+    text-align: center;
+    text-transform:capitalize;
+    margin-bottom: 16px;
+}
+.ready p{
+    font-size:16px;
+    font-weight:400px;
+    line-height:24px;
+    text-align:center;
+    margin-bottom: 16px;
+}
+.ready .btn{
+    border-radius: 4px;
+    padding:16.5px 46px 16px 16px;
+    background: #30B868;
+    justify-content: center;
+    align-items: center;
+    margin:0px 543px;
+}
+.free{
+    display:flex;
+    gap:10px;
+}
